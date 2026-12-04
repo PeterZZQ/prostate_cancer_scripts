@@ -1,0 +1,26 @@
+source	target	pathway_name	prob	pval
+1	Endothelial	Basal	PTN	0.000249755448172595	0
+2	Endothelial	DC	PTN	1.65492605741097e-05	0
+3	Endothelial	Endothelial	PTN	0.000116075439289596	0
+4	Endothelial	Fibroblast	PTN	6.24769233428787e-05	0
+5	Endothelial	Luminal	PTN	0.000222387467603142	0
+6	Endothelial	Lymphoid	PTN	2.95770228076436e-05	0
+7	Endothelial	Macrophage	PTN	5.45042384068437e-05	0
+8	Endothelial	Monocytes	PTN	1.9803444385683e-05	0
+9	Endothelial	Str_Glial	PTN	5.82424903004505e-05	0
+10	Endothelial	Str_SmoothMuscle	PTN	0.0001162554159494	0
+11	Lymphoid	Luminal	SPP1	2.89042760032127e-06	0
+12	Lymphoid	Lymphoid	CCL	0.000187207806760664	0
+13	Monocytes	Fibroblast	IL4	5.86224656064819e-06	0
+14	Monocytes	Macrophage	IL4	8.54101243615816e-07	0
+15	Monocytes	Monocytes	CXCL	0.000808573666317245	0
+16	Str_SmoothMuscle	Basal	PTN	0.000791379693958752	0
+17	Str_SmoothMuscle	DC	PTN	4.59360707196645e-05	0
+18	Str_SmoothMuscle	Endothelial	PTN	6.80510684263739e-05	0
+19	Str_SmoothMuscle	Fibroblast	PTN	0.000371091615911679	0
+20	Str_SmoothMuscle	Luminal	PTN	0.000758817073660946	0
+21	Str_SmoothMuscle	Lymphoid	PTN	7.51855294346414e-05	0
+22	Str_SmoothMuscle	Macrophage	PTN	0.000238927552021623	0
+23	Str_SmoothMuscle	Monocytes	PTN	6.050550256504e-05	0
+24	Str_SmoothMuscle	Str_Glial	PTN	0.000226783649213381	0
+25	Str_SmoothMuscle	Str_SmoothMuscle	PTN	0.000968684130974511	0

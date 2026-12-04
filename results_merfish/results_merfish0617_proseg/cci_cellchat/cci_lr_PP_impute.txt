@@ -1,0 +1,474 @@
+source	target	ligand	receptor	prob	pval	interaction_name	interaction_name_2	pathway_name	annotation	evidence
+1	Basal	Basal	Tgfb1	TGFbR1_R2	0.000326293200410138	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+2	DC	Basal	Tgfb1	TGFbR1_R2	0.000156741199825962	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+3	Endothelial	Basal	Tgfb1	TGFbR1_R2	0.000239393360440101	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+4	Fibroblast	Basal	Tgfb1	TGFbR1_R2	4.96162522140768e-05	0.01	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+5	Lymphoid	Basal	Tgfb1	TGFbR1_R2	0.000244816166946702	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+6	Macrophage	Basal	Tgfb1	TGFbR1_R2	0.000129310800069522	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+7	Monocytes	Basal	Tgfb1	TGFbR1_R2	7.1275140522284e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+8	Str_SmoothMuscle	Basal	Tgfb1	TGFbR1_R2	5.60121432747724e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+9	Basal	DC	Tgfb1	TGFbR1_R2	6.81698187701065e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+10	DC	DC	Tgfb1	TGFbR1_R2	0.000830920951979221	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+11	Endothelial	DC	Tgfb1	TGFbR1_R2	0.000214769906472987	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+12	Fibroblast	DC	Tgfb1	TGFbR1_R2	7.78356664160111e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+13	Lymphoid	DC	Tgfb1	TGFbR1_R2	0.000259021472127447	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+14	Macrophage	DC	Tgfb1	TGFbR1_R2	0.000133138390141906	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+15	Monocytes	DC	Tgfb1	TGFbR1_R2	5.32388086061899e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+16	Str_SmoothMuscle	DC	Tgfb1	TGFbR1_R2	5.47405392271723e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+17	Basal	Endothelial	Tgfb1	TGFbR1_R2	0.00018784074664168	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+18	DC	Endothelial	Tgfb1	TGFbR1_R2	0.000385503099287064	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+19	Endothelial	Endothelial	Tgfb1	TGFbR1_R2	0.00135014986142076	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+20	Fibroblast	Endothelial	Tgfb1	TGFbR1_R2	0.000183612614154683	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+21	Lymphoid	Endothelial	Tgfb1	TGFbR1_R2	0.000465049657780685	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+22	Macrophage	Endothelial	Tgfb1	TGFbR1_R2	0.000327290742256423	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+23	Monocytes	Endothelial	Tgfb1	TGFbR1_R2	9.33795196609796e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+24	Str_Glial	Endothelial	Tgfb1	TGFbR1_R2	9.08702222066874e-05	0.01	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+25	Str_SmoothMuscle	Endothelial	Tgfb1	TGFbR1_R2	0.0001717539442323	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+26	Basal	Fibroblast	Tgfb1	TGFbR1_R2	0.000125572367472456	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+27	DC	Fibroblast	Tgfb1	TGFbR1_R2	0.000450137894614774	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+28	Endothelial	Fibroblast	Tgfb1	TGFbR1_R2	0.000587995243838441	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+29	Fibroblast	Fibroblast	Tgfb1	TGFbR1_R2	0.000270282548428778	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+30	Lymphoid	Fibroblast	Tgfb1	TGFbR1_R2	0.000459491390930812	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+31	Macrophage	Fibroblast	Tgfb1	TGFbR1_R2	0.000464190498927668	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+32	Monocytes	Fibroblast	Tgfb1	TGFbR1_R2	7.25272183204505e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+33	Str_Glial	Fibroblast	Tgfb1	TGFbR1_R2	8.91490051269345e-05	0.03	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+34	Str_SmoothMuscle	Fibroblast	Tgfb1	TGFbR1_R2	0.000213270715296305	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+35	Basal	Luminal	Tgfb1	TGFbR1_R2	0.000832908858486904	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+36	DC	Luminal	Tgfb1	TGFbR1_R2	0.000382664606491703	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+37	Endothelial	Luminal	Tgfb1	TGFbR1_R2	0.000586103418218963	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+38	Fibroblast	Luminal	Tgfb1	TGFbR1_R2	0.000111223667281338	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+39	Lymphoid	Luminal	Tgfb1	TGFbR1_R2	0.000629173622617996	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+40	Macrophage	Luminal	Tgfb1	TGFbR1_R2	0.000328685101563423	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+41	Monocytes	Luminal	Tgfb1	TGFbR1_R2	0.000215422258365549	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+42	Str_Glial	Luminal	Tgfb1	TGFbR1_R2	8.61467274874842e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+43	Str_SmoothMuscle	Luminal	Tgfb1	TGFbR1_R2	0.000129198973338689	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+44	Basal	Lymphoid	Tgfb1	TGFbR1_R2	0.000150758820346529	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+45	DC	Lymphoid	Tgfb1	TGFbR1_R2	0.000364119340590022	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+46	Endothelial	Lymphoid	Tgfb1	TGFbR1_R2	0.000365547525676799	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+47	Fibroblast	Lymphoid	Tgfb1	TGFbR1_R2	0.000113154347628942	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+48	Lymphoid	Lymphoid	Tgfb1	TGFbR1_R2	0.001396375634926	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+49	Macrophage	Lymphoid	Tgfb1	TGFbR1_R2	0.000224457795754675	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+50	Monocytes	Lymphoid	Tgfb1	TGFbR1_R2	9.42051521659938e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+51	Str_Glial	Lymphoid	Tgfb1	TGFbR1_R2	5.95090617076353e-05	0.02	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+52	Str_SmoothMuscle	Lymphoid	Tgfb1	TGFbR1_R2	8.59026235792879e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+53	Basal	Macrophage	Tgfb1	TGFbR1_R2	0.00014772691684393	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+54	DC	Macrophage	Tgfb1	TGFbR1_R2	0.000350184212296277	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+55	Endothelial	Macrophage	Tgfb1	TGFbR1_R2	0.000476445251263567	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+56	Fibroblast	Macrophage	Tgfb1	TGFbR1_R2	0.000209099013073823	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+57	Lymphoid	Macrophage	Tgfb1	TGFbR1_R2	0.00041648468009035	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+58	Macrophage	Macrophage	Tgfb1	TGFbR1_R2	0.000359873478983162	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+59	Monocytes	Macrophage	Tgfb1	TGFbR1_R2	7.13865270483119e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+60	Str_SmoothMuscle	Macrophage	Tgfb1	TGFbR1_R2	0.000135289092032524	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+61	Basal	Monocytes	Tgfb1	TGFbR1_R2	6.90897044320158e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+62	DC	Monocytes	Tgfb1	TGFbR1_R2	0.000118127155742412	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+63	Endothelial	Monocytes	Tgfb1	TGFbR1_R2	0.000115205695067419	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+64	Fibroblast	Monocytes	Tgfb1	TGFbR1_R2	2.7909360308901e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+65	Lymphoid	Monocytes	Tgfb1	TGFbR1_R2	0.00014780846101198	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+66	Macrophage	Monocytes	Tgfb1	TGFbR1_R2	6.06005566009624e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+67	Monocytes	Monocytes	Tgfb1	TGFbR1_R2	0.00153066143921652	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+68	Str_Glial	Monocytes	Tgfb1	TGFbR1_R2	2.53741158482288e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+69	Str_SmoothMuscle	Monocytes	Tgfb1	TGFbR1_R2	2.52159264274472e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+70	Basal	Str_Glial	Tgfb1	TGFbR1_R2	5.94304945087601e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+71	DC	Str_Glial	Tgfb1	TGFbR1_R2	0.00015292451474797	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+72	Endothelial	Str_Glial	Tgfb1	TGFbR1_R2	0.00021629291210291	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+73	Fibroblast	Str_Glial	Tgfb1	TGFbR1_R2	6.54847495488635e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+74	Lymphoid	Str_Glial	Tgfb1	TGFbR1_R2	0.000180569946850792	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+75	Macrophage	Str_Glial	Tgfb1	TGFbR1_R2	0.000102875055909213	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+76	Monocytes	Str_Glial	Tgfb1	TGFbR1_R2	4.88569416184849e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+77	Str_SmoothMuscle	Str_Glial	Tgfb1	TGFbR1_R2	6.35386149211939e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+78	Basal	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000116964514969915	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+79	DC	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000263590183074835	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+80	Endothelial	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000456379904178939	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+81	Fibroblast	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000174914664975087	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+82	Lymphoid	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000290918959283735	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+83	Macrophage	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.00024736993075301	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+84	Monocytes	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	5.42064529281561e-05	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+85	Str_SmoothMuscle	Str_SmoothMuscle	Tgfb1	TGFbR1_R2	0.000214853405404339	0	TGFB1_TGFBR1_TGFBR2	Tgfb1 - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+86	DC	Basal	Tgfb3	TGFbR1_R2	0.00011623348475034	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+87	Endothelial	Basal	Tgfb3	TGFbR1_R2	0.000315899089410191	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+88	Fibroblast	Basal	Tgfb3	TGFbR1_R2	0.000258747654793473	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+89	Str_Glial	Basal	Tgfb3	TGFbR1_R2	0.00012005064562741	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+90	Str_SmoothMuscle	Basal	Tgfb3	TGFbR1_R2	0.000561382426507561	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+91	DC	DC	Tgfb3	TGFbR1_R2	0.000615067323197256	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+92	Endothelial	DC	Tgfb3	TGFbR1_R2	0.00028397652338989	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+93	Fibroblast	DC	Tgfb3	TGFbR1_R2	0.000410335757899212	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+94	Lymphoid	DC	Tgfb3	TGFbR1_R2	0.000162296930760483	0.02	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+95	Str_Glial	DC	Tgfb3	TGFbR1_R2	0.000134669791210758	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+96	Str_SmoothMuscle	DC	Tgfb3	TGFbR1_R2	0.000557710029165576	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+97	DC	Endothelial	Tgfb3	TGFbR1_R2	0.00028636464368131	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+98	Endothelial	Endothelial	Tgfb3	TGFbR1_R2	0.00177825401699328	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+99	Fibroblast	Endothelial	Tgfb3	TGFbR1_R2	0.000947792416248162	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+100	Lymphoid	Endothelial	Tgfb3	TGFbR1_R2	0.000293108543004736	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+101	Macrophage	Endothelial	Tgfb3	TGFbR1_R2	0.000351222727374411	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+102	Str_Glial	Endothelial	Tgfb3	TGFbR1_R2	0.000341452015281775	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+103	Str_SmoothMuscle	Endothelial	Tgfb3	TGFbR1_R2	0.00169507881787322	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+104	DC	Fibroblast	Tgfb3	TGFbR1_R2	0.000335351079804641	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+105	Endothelial	Fibroblast	Tgfb3	TGFbR1_R2	0.000771950897540677	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+106	Fibroblast	Fibroblast	Tgfb3	TGFbR1_R2	0.00137126245790008	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+107	Lymphoid	Fibroblast	Tgfb3	TGFbR1_R2	0.000291013195635514	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+108	Macrophage	Fibroblast	Tgfb3	TGFbR1_R2	0.000497935563122828	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+109	Str_Glial	Fibroblast	Tgfb3	TGFbR1_R2	0.000332044698176384	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+110	Str_SmoothMuscle	Fibroblast	Tgfb3	TGFbR1_R2	0.00205095517860482	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+111	DC	Luminal	Tgfb3	TGFbR1_R2	0.000284748863608098	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+112	Endothelial	Luminal	Tgfb3	TGFbR1_R2	0.000770466590903907	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+113	Fibroblast	Luminal	Tgfb3	TGFbR1_R2	0.000568237314787852	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+114	Lymphoid	Luminal	Tgfb3	TGFbR1_R2	0.000397699271287538	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+115	Macrophage	Luminal	Tgfb3	TGFbR1_R2	0.000352635981982103	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+116	Str_Glial	Luminal	Tgfb3	TGFbR1_R2	0.000322009344960164	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+117	Str_SmoothMuscle	Luminal	Tgfb3	TGFbR1_R2	0.00125550658611092	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+118	DC	Lymphoid	Tgfb3	TGFbR1_R2	0.000270520142119552	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+119	Endothelial	Lymphoid	Tgfb3	TGFbR1_R2	0.000481375973331967	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+120	Fibroblast	Lymphoid	Tgfb3	TGFbR1_R2	0.000583577186317632	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+121	Lymphoid	Lymphoid	Tgfb3	TGFbR1_R2	0.000880316448119757	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+122	Macrophage	Lymphoid	Tgfb3	TGFbR1_R2	0.000240865642125854	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+123	Str_Glial	Lymphoid	Tgfb3	TGFbR1_R2	0.000223509791648263	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+124	Str_SmoothMuscle	Lymphoid	Tgfb3	TGFbR1_R2	0.000846666999339893	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+125	DC	Macrophage	Tgfb3	TGFbR1_R2	0.000259581881213477	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+126	Endothelial	Macrophage	Tgfb3	TGFbR1_R2	0.000628982226325601	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+127	Fibroblast	Macrophage	Tgfb3	TGFbR1_R2	0.0010930097380058	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+128	Lymphoid	Macrophage	Tgfb3	TGFbR1_R2	0.000261578347678515	0.01	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+129	Str_Glial	Macrophage	Tgfb3	TGFbR1_R2	0.000237637149983659	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+130	Str_SmoothMuscle	Macrophage	Tgfb3	TGFbR1_R2	0.00136075334969851	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+131	DC	Monocytes	Tgfb3	TGFbR1_R2	8.7771696719359e-05	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+132	Endothelial	Monocytes	Tgfb3	TGFbR1_R2	0.000151691194189136	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+133	Fibroblast	Monocytes	Tgfb3	TGFbR1_R2	0.000143841928121685	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+134	Lymphoid	Monocytes	Tgfb3	TGFbR1_R2	9.32003315530108e-05	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+135	Macrophage	Monocytes	Tgfb3	TGFbR1_R2	6.50294587910269e-05	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+136	Str_Glial	Monocytes	Tgfb3	TGFbR1_R2	9.5270060317471e-05	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+137	Str_SmoothMuscle	Monocytes	Tgfb3	TGFbR1_R2	0.00024828069556844	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+138	DC	Str_Glial	Tgfb3	TGFbR1_R2	0.000113331875802036	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+139	Endothelial	Str_Glial	Tgfb3	TGFbR1_R2	0.000285615596978847	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+140	Fibroblast	Str_Glial	Tgfb3	TGFbR1_R2	0.000342790238192316	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+141	Lymphoid	Str_Glial	Tgfb3	TGFbR1_R2	0.000113364298104147	0.01	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+142	Str_Glial	Str_Glial	Tgfb3	TGFbR1_R2	0.000795384760924201	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+143	Str_SmoothMuscle	Str_Glial	Tgfb3	TGFbR1_R2	0.000640450828118663	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+144	DC	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.000195385518963673	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+145	Endothelial	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.000602515441540674	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+146	Fibroblast	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.000914505163689027	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+147	Lymphoid	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.000182704927748167	0.01	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+148	Str_Glial	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.000268438825170064	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+149	Str_SmoothMuscle	Str_SmoothMuscle	Tgfb3	TGFbR1_R2	0.00216168141060489	0	TGFB3_TGFBR1_TGFBR2	Tgfb3  - (Tgfbr1+Tgfbr2)	TGFb	Secreted Signaling	KEGG: mmu04350
+150	DC	DC	Ccl5	Ccr1	2.22589826916573e-05	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+151	Lymphoid	DC	Ccl5	Ccr1	8.62689975387802e-05	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+152	DC	Macrophage	Ccl5	Ccr1	2.61293336392578e-05	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+153	Lymphoid	Macrophage	Ccl5	Ccr1	0.000382688691274705	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+154	DC	Monocytes	Ccl5	Ccr1	8.59943908732528e-06	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+155	Lymphoid	Monocytes	Ccl5	Ccr1	0.00013096024134715	0	CCL5_CCR1	Ccl5  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+156	Monocytes	DC	Ccl3	Ccr1	2.21674450258924e-06	0	CCL3_CCR1	Ccl3  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+157	Monocytes	Macrophage	Ccl3	Ccr1	8.26492598999502e-06	0	CCL3_CCR1	Ccl3  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+158	Monocytes	Monocytes	Ccl3	Ccr1	0.000172423117716454	0	CCL3_CCR1	Ccl3  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+159	Macrophage	DC	Ccl8	Ccr1	1.87239896411996e-05	0	CCL8_CCR1	Ccl8  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+160	Macrophage	Macrophage	Ccl8	Ccr1	0.000140435212325056	0	CCL8_CCR1	Ccl8  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+161	Macrophage	Monocytes	Ccl8	Ccr1	2.29342145886202e-05	0	CCL8_CCR1	Ccl8  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+162	DC	DC	Ccl9	Ccr1	3.10849095481546e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+163	Macrophage	DC	Ccl9	Ccr1	4.56501211734592e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+164	Monocytes	DC	Ccl9	Ccr1	5.19355579692548e-07	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+165	DC	Macrophage	Ccl9	Ccr1	3.64778268328526e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+166	Macrophage	Macrophage	Ccl9	Ccr1	0.000341517815639039	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+167	Monocytes	Macrophage	Ccl9	Ccr1	1.93811906217892e-06	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+168	DC	Monocytes	Ccl9	Ccr1	1.20001657320094e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+169	Macrophage	Monocytes	Ccl9	Ccr1	5.55923357674515e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+170	Monocytes	Monocytes	Ccl9	Ccr1	4.04798014637211e-05	0	CCL9_CCR1	Ccl9  - Ccr1	CCL	Secreted Signaling	KEGG: mmu04060
+171	DC	Basal	Ccl5	Ccr3	1.46094841433511e-05	0	CCL5_CCR3	Ccl5  - Ccr3	CCL	Secreted Signaling	KEGG: mmu04060
+172	Lymphoid	Basal	Ccl5	Ccr3	0.000280575873933342	0	CCL5_CCR3	Ccl5  - Ccr3	CCL	Secreted Signaling	KEGG: mmu04060
+173	DC	Monocytes	Ccl5	Ccr3	1.08187918298405e-05	0	CCL5_CCR3	Ccl5  - Ccr3	CCL	Secreted Signaling	KEGG: mmu04060
+174	Lymphoid	Monocytes	Ccl5	Ccr3	0.00016355035026357	0	CCL5_CCR3	Ccl5  - Ccr3	CCL	Secreted Signaling	KEGG: mmu04060
+175	DC	Endothelial	Ccl5	Ackr1	7.99234516015365e-06	0	CCL5_ACKR1	Ccl5  - Ackr1	CCL	Secreted Signaling	PMID: 26740381
+176	Lymphoid	Endothelial	Ccl5	Ackr1	0.000119932311623841	0	CCL5_ACKR1	Ccl5  - Ackr1	CCL	Secreted Signaling	PMID: 26740381
+177	Macrophage	Endothelial	Ccl8	Ackr1	3.53639028309956e-05	0	CCL8_ACKR1	Ccl8  - Ackr1	CCL	Secreted Signaling	PMID: 26740381
+178	DC	Endothelial	Ccl17	Ackr1	2.20315486670762e-05	0	CCL17_ACKR1	Ccl17  - Ackr1	CCL	Secreted Signaling	PMID: 26740381
+179	Monocytes	Macrophage	Cxcl1	Cxcr2	1.6806061213955e-05	0	CXCL1_CXCR2	Cxcl1  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+180	Monocytes	Monocytes	Cxcl1	Cxcr2	0.000752335033010039	0	CXCL1_CXCR2	Cxcl1  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+181	Basal	Macrophage	Cxcl2	Cxcr2	0.000149879148163984	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+182	Luminal	Macrophage	Cxcl2	Cxcr2	3.89604346889053e-05	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+183	Monocytes	Macrophage	Cxcl2	Cxcr2	0.000136167646087043	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+184	Basal	Monocytes	Cxcl2	Cxcr2	0.000144623789855026	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+185	Luminal	Monocytes	Cxcl2	Cxcr2	4.55453382119683e-05	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+186	Monocytes	Monocytes	Cxcl2	Cxcr2	0.00566342749433963	0	CXCL2_CXCR2	Cxcl2  - Cxcr2	CXCL	Secreted Signaling	KEGG: mmu04060
+187	Endothelial	DC	Cxcl12	Cxcr4	4.20368946473089e-05	0	CXCL12_CXCR4	Cxcl12  - Cxcr4	CXCL	Secreted Signaling	KEGG: mmu04060
+188	Endothelial	Lymphoid	Cxcl12	Cxcr4	0.000141338831013157	0	CXCL12_CXCR4	Cxcl12  - Cxcr4	CXCL	Secreted Signaling	KEGG: mmu04060
+189	Endothelial	Monocytes	Cxcl12	Cxcr4	3.16797950847692e-05	0	CXCL12_CXCR4	Cxcl12  - Cxcr4	CXCL	Secreted Signaling	KEGG: mmu04060
+190	DC	Lymphoid	Cxcl16	Cxcr6	0.000166780936293346	0	CXCL16_CXCR6	Cxcl16  - Cxcr6	CXCL	Secreted Signaling	KEGG: mmu04060
+191	Luminal	Lymphoid	Cxcl16	Cxcr6	9.28658674157219e-05	0	CXCL16_CXCR6	Cxcl16  - Cxcr6	CXCL	Secreted Signaling	KEGG: mmu04060
+192	Macrophage	Lymphoid	Cxcl16	Cxcr6	0.00021992271350514	0	CXCL16_CXCR6	Cxcl16  - Cxcr6	CXCL	Secreted Signaling	KEGG: mmu04060
+193	Monocytes	Lymphoid	Cxcl16	Cxcr6	0.000193782606828408	0	CXCL16_CXCR6	Cxcl16  - Cxcr6	CXCL	Secreted Signaling	KEGG: mmu04060
+194	Monocytes	Endothelial	Cxcl1	Ackr1	4.86619519321309e-06	0	CXCL1_ACKR1	Cxcl1  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+195	Basal	Endothelial	Cxcl2	Ackr1	4.22197798900882e-05	0	CXCL2_ACKR1	Cxcl2  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+196	Luminal	Endothelial	Cxcl2	Ackr1	1.05959285602286e-05	0	CXCL2_ACKR1	Cxcl2  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+197	Monocytes	Endothelial	Cxcl2	Ackr1	4.00934058020769e-05	0	CXCL2_ACKR1	Cxcl2  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+198	Basal	Endothelial	Cxcl9	Ackr1	5.51240710611021e-06	0	CXCL9_ACKR1	Cxcl9  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+199	DC	Endothelial	Cxcl9	Ackr1	1.10826082123624e-06	0	CXCL9_ACKR1	Cxcl9  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+200	Basal	Basal	Csf1	Csf1r	0.000151090572632435	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+201	Endothelial	Basal	Csf1	Csf1r	4.52853020586985e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+202	Fibroblast	Basal	Csf1	Csf1r	0.000103366283070682	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+203	Monocytes	Basal	Csf1	Csf1r	2.73771686186777e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+204	Str_Glial	Basal	Csf1	Csf1r	3.17182771290641e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+205	Str_SmoothMuscle	Basal	Csf1	Csf1r	6.37720613594265e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+206	Fibroblast	DC	Csf1	Csf1r	6.41260093119717e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+207	Basal	Endothelial	Csf1	Csf1r	4.40390839052732e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+208	Fibroblast	Endothelial	Csf1	Csf1r	0.000193487327673615	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+209	Monocytes	Endothelial	Csf1	Csf1r	1.81849938154486e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+210	Str_Glial	Endothelial	Csf1	Csf1r	4.58273908561924e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+211	Str_SmoothMuscle	Endothelial	Csf1	Csf1r	9.88117825257856e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+212	Basal	Fibroblast	Csf1	Csf1r	9.8871863145171e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+213	Endothelial	Fibroblast	Csf1	Csf1r	0.000190285634320226	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+214	Fibroblast	Fibroblast	Csf1	Csf1r	0.000947666236855954	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+215	Luminal	Fibroblast	Csf1	Csf1r	5.17017063886758e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+216	Lymphoid	Fibroblast	Csf1	Csf1r	7.50253808583394e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+217	Macrophage	Fibroblast	Csf1	Csf1r	0.000201715594008391	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+218	Monocytes	Fibroblast	Csf1	Csf1r	4.73536777532365e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+219	Str_Glial	Fibroblast	Csf1	Csf1r	0.000150311855119759	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+220	Str_SmoothMuscle	Fibroblast	Csf1	Csf1r	0.000409896540660034	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+221	Fibroblast	Luminal	Csf1	Csf1r	5.36265831375887e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+222	Monocytes	Luminal	Csf1	Csf1r	1.92328651738863e-05	0.02	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+223	Str_SmoothMuscle	Luminal	Csf1	Csf1r	3.39521754070058e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+224	Fibroblast	Lymphoid	Csf1	Csf1r	8.71115175402351e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+225	Basal	Macrophage	Csf1	Csf1r	0.000224502258065763	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+226	DC	Macrophage	Csf1	Csf1r	7.31403758973487e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+227	Endothelial	Macrophage	Csf1	Csf1r	0.000295788088103574	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+228	Fibroblast	Macrophage	Csf1	Csf1r	0.00141296060818115	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+229	Luminal	Macrophage	Csf1	Csf1r	0.000133476024471717	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+230	Lymphoid	Macrophage	Csf1	Csf1r	0.000129973841651073	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+231	Macrophage	Macrophage	Csf1	Csf1r	0.00030290644700128	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+232	Monocytes	Macrophage	Csf1	Csf1r	8.93953629879726e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+233	Str_Glial	Macrophage	Csf1	Csf1r	0.000205484322479567	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+234	Str_SmoothMuscle	Macrophage	Csf1	Csf1r	0.00050427833735159	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+235	Basal	Monocytes	Csf1	Csf1r	3.13488688771912e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+236	Endothelial	Monocytes	Csf1	Csf1r	2.14120843882813e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+237	Fibroblast	Monocytes	Csf1	Csf1r	5.66056280189278e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+238	Luminal	Monocytes	Csf1	Csf1r	2.22065421273337e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+239	Lymphoid	Monocytes	Csf1	Csf1r	1.38174357320837e-05	0.03	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+240	Macrophage	Monocytes	Csf1	Csf1r	1.51837029541023e-05	0.02	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+241	Monocytes	Monocytes	Csf1	Csf1r	0.000575387282302638	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+242	Str_Glial	Monocytes	Csf1	Csf1r	2.47362754174971e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+243	Str_SmoothMuscle	Monocytes	Csf1	Csf1r	2.80308722999892e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+244	Basal	Str_Glial	Csf1	Csf1r	3.22415673580048e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+245	Endothelial	Str_Glial	Csf1	Csf1r	4.79009008124959e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+246	Fibroblast	Str_Glial	Csf1	Csf1r	0.000159708451265468	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+247	Monocytes	Str_Glial	Csf1	Csf1r	2.19621033498756e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+248	Str_Glial	Str_Glial	Csf1	Csf1r	0.000245861027390597	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+249	Str_SmoothMuscle	Str_Glial	Csf1	Csf1r	8.47927283368908e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+250	Basal	Str_SmoothMuscle	Csf1	Csf1r	6.24702314590578e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+251	Endothelial	Str_SmoothMuscle	Csf1	Csf1r	9.95304343727088e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+252	Fibroblast	Str_SmoothMuscle	Csf1	Csf1r	0.000419783326403886	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+253	Luminal	Str_SmoothMuscle	Csf1	Csf1r	3.35263401086686e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+254	Monocytes	Str_SmoothMuscle	Csf1	Csf1r	2.39884060477828e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+255	Str_Glial	Str_SmoothMuscle	Csf1	Csf1r	8.17173066235662e-05	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+256	Str_SmoothMuscle	Str_SmoothMuscle	Csf1	Csf1r	0.000282186664962446	0	CSF1_CSF1R	Csf1  - Csf1r	CSF	Secreted Signaling	KEGG: mmu04060
+257	Luminal	Luminal	Tnfsf11	Tnfrsf11a	0.000204117011464394	0	TNFSF11_TNFRSF11A	Tnfsf11  - Tnfrsf11a	RANKL	Secreted Signaling	KEGG: mmu04060
+258	Lymphoid	Luminal	Tnfsf11	Tnfrsf11a	6.10892713325488e-05	0	TNFSF11_TNFRSF11A	Tnfsf11  - Tnfrsf11a	RANKL	Secreted Signaling	KEGG: mmu04060
+259	Monocytes	Basal	Spp1	Cd44	3.17590885869306e-05	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+260	Monocytes	DC	Spp1	Cd44	1.76255194662025e-06	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+261	Monocytes	Luminal	Spp1	Cd44	0.00012167576823527	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+262	Monocytes	Lymphoid	Spp1	Cd44	5.25186806659358e-06	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+263	Monocytes	Monocytes	Spp1	Cd44	0.000383960464947269	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+264	Basal	Luminal	Ptn	Ptprz1	0.000446167911526791	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+265	Endothelial	Luminal	Ptn	Ptprz1	0.000118338825782215	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+266	Fibroblast	Luminal	Ptn	Ptprz1	4.21240858598062e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+267	Monocytes	Luminal	Ptn	Ptprz1	1.85895395410134e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+268	Str_Glial	Luminal	Ptn	Ptprz1	0.000258319580443941	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+269	Str_SmoothMuscle	Luminal	Ptn	Ptprz1	0.000251044011199189	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+270	Basal	Monocytes	Ptn	Ptprz1	3.08485286633917e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+271	Endothelial	Monocytes	Ptn	Ptprz1	1.93439768574664e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+272	Fibroblast	Monocytes	Ptn	Ptprz1	8.80372678491573e-06	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+273	Monocytes	Monocytes	Ptn	Ptprz1	0.000109754115579526	0.03	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+274	Str_Glial	Monocytes	Ptn	Ptprz1	6.40121658375419e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+275	Str_SmoothMuscle	Monocytes	Ptn	Ptprz1	4.10553594936304e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+276	Basal	Str_Glial	Ptn	Ptprz1	0.000122756526744416	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+277	Endothelial	Str_Glial	Ptn	Ptprz1	0.000167648279041924	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+278	Fibroblast	Str_Glial	Ptn	Ptprz1	9.62288957911846e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+279	Monocytes	Str_Glial	Ptn	Ptprz1	1.62642340407001e-05	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+280	Str_Glial	Str_Glial	Ptn	Ptprz1	0.00241406748248046	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+281	Str_SmoothMuscle	Str_Glial	Ptn	Ptprz1	0.000475973209079255	0	PTN_PTPRZ1	Ptn  - Ptprz1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+282	Basal	Basal	Ptn	Sdc1	0.00423817787555426	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+283	Endothelial	Basal	Ptn	Sdc1	0.00117862377241654	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+284	Fibroblast	Basal	Ptn	Sdc1	0.000477407132078074	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+285	Monocytes	Basal	Ptn	Sdc1	0.000156067215984461	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+286	Str_Glial	Basal	Ptn	Sdc1	0.00198988521473358	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+287	Str_SmoothMuscle	Basal	Ptn	Sdc1	0.00246417851844543	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+288	Basal	DC	Ptn	Sdc1	3.60489616011192e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+289	Endothelial	DC	Ptn	Sdc1	4.24926136360869e-05	0.01	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+290	Fibroblast	DC	Ptn	Sdc1	2.91234615676656e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+291	Str_Glial	DC	Ptn	Sdc1	0.000107021694282802	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+292	Str_SmoothMuscle	DC	Ptn	Sdc1	0.000106320431982914	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+293	Basal	Endothelial	Ptn	Sdc1	0.000287428569586593	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+294	Endothelial	Endothelial	Ptn	Sdc1	0.000777867844526794	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+295	Fibroblast	Endothelial	Ptn	Sdc1	0.000199876432053739	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+296	Str_Glial	Endothelial	Ptn	Sdc1	0.000765748752627349	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+297	Str_SmoothMuscle	Endothelial	Ptn	Sdc1	0.000947381488172259	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+298	Basal	Fibroblast	Ptn	Sdc1	0.000289470617601315	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+299	Endothelial	Fibroblast	Ptn	Sdc1	0.000512475851763709	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+300	Fibroblast	Fibroblast	Ptn	Sdc1	0.000443161073791161	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+301	Str_Glial	Fibroblast	Ptn	Sdc1	0.00111894655765121	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+302	Str_SmoothMuscle	Fibroblast	Ptn	Sdc1	0.00175936699230112	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+303	Basal	Luminal	Ptn	Sdc1	0.00287363875054033	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+304	Endothelial	Luminal	Ptn	Sdc1	0.000767497511922452	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+305	Fibroblast	Luminal	Ptn	Sdc1	0.000279702390643765	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+306	Monocytes	Luminal	Ptn	Sdc1	0.000123762318723735	0.01	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+307	Str_Glial	Luminal	Ptn	Sdc1	0.00149089055355483	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+308	Str_SmoothMuscle	Luminal	Ptn	Sdc1	0.00153589547295439	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+309	Basal	Lymphoid	Ptn	Sdc1	0.000261213308973002	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+310	Endothelial	Lymphoid	Ptn	Sdc1	0.000238530011884505	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+311	Fibroblast	Lymphoid	Ptn	Sdc1	0.000139491107501783	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+312	Str_Glial	Lymphoid	Ptn	Sdc1	0.000567266532982771	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+313	Str_SmoothMuscle	Lymphoid	Ptn	Sdc1	0.000536232280480107	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+314	Basal	Macrophage	Ptn	Sdc1	0.000127604494369139	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+315	Endothelial	Macrophage	Ptn	Sdc1	0.000154306772277022	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+316	Fibroblast	Macrophage	Ptn	Sdc1	0.000127850452981081	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+317	Str_Glial	Macrophage	Ptn	Sdc1	0.000307441041479473	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+318	Str_SmoothMuscle	Macrophage	Ptn	Sdc1	0.000427313773037791	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+319	Basal	Monocytes	Ptn	Sdc1	0.000184527612625881	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+320	Endothelial	Monocytes	Ptn	Sdc1	0.000116184714911423	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+321	Fibroblast	Monocytes	Ptn	Sdc1	5.3608959417067e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+322	Str_Glial	Monocytes	Ptn	Sdc1	0.000358206935014716	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+323	Str_SmoothMuscle	Monocytes	Ptn	Sdc1	0.000238144710850803	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+324	Basal	Str_Glial	Ptn	Sdc1	9.60058279360763e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+325	Endothelial	Str_Glial	Ptn	Sdc1	0.000131059157454008	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+326	Fibroblast	Str_Glial	Ptn	Sdc1	7.51201089463758e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+327	Str_Glial	Str_Glial	Ptn	Sdc1	0.00190139460681187	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+328	Str_SmoothMuscle	Str_Glial	Ptn	Sdc1	0.000373454588544043	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+329	Basal	Str_SmoothMuscle	Ptn	Sdc1	0.000274504630482962	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+330	Endothelial	Str_SmoothMuscle	Ptn	Sdc1	0.000402194143318768	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+331	Fibroblast	Str_SmoothMuscle	Ptn	Sdc1	0.000292530080624545	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+332	Str_Glial	Str_SmoothMuscle	Ptn	Sdc1	0.000919712240858634	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+333	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc1	0.00182250343393506	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+334	Basal	Basal	Ptn	Sdc3	0.000912853907453156	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+335	Endothelial	Basal	Ptn	Sdc3	0.000251633335173912	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+336	Fibroblast	Basal	Ptn	Sdc3	9.8898958431558e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+337	Monocytes	Basal	Ptn	Sdc3	3.22198786556281e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+338	Str_Glial	Basal	Ptn	Sdc3	0.000490389781478856	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+339	Str_SmoothMuscle	Basal	Ptn	Sdc3	0.000565919144269642	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+340	Basal	DC	Ptn	Sdc3	0.000290255195229995	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+341	Endothelial	DC	Ptn	Sdc3	0.000343293966698083	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+342	Fibroblast	DC	Ptn	Sdc3	0.000237960037268992	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+343	Monocytes	DC	Ptn	Sdc3	3.68345550306252e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+344	Str_Glial	DC	Ptn	Sdc3	0.000815044293991288	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+345	Str_SmoothMuscle	DC	Ptn	Sdc3	0.000834487093580354	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+346	Basal	Endothelial	Ptn	Sdc3	0.000384008905957946	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+347	Endothelial	Endothelial	Ptn	Sdc3	0.00104007401893803	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+348	Fibroblast	Endothelial	Ptn	Sdc3	0.000267969586474938	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+349	Monocytes	Endothelial	Ptn	Sdc3	3.09938008350736e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+350	Str_Glial	Endothelial	Ptn	Sdc3	0.00100979593343646	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+351	Str_SmoothMuscle	Endothelial	Ptn	Sdc3	0.001258128435286	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+352	Basal	Fibroblast	Ptn	Sdc3	0.000177479914448887	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+353	Endothelial	Fibroblast	Ptn	Sdc3	0.000313860039237112	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+354	Fibroblast	Fibroblast	Ptn	Sdc3	0.000270401138194994	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+355	Monocytes	Fibroblast	Ptn	Sdc3	1.65643257054922e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+356	Str_Glial	Fibroblast	Ptn	Sdc3	0.000698691609999911	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+357	Str_SmoothMuscle	Fibroblast	Ptn	Sdc3	0.00108778437431725	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+358	Basal	Lymphoid	Ptn	Sdc3	0.000100614407072803	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+359	Endothelial	Lymphoid	Ptn	Sdc3	9.17402876797838e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+360	Fibroblast	Lymphoid	Ptn	Sdc3	5.33824521329979e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+361	Monocytes	Lymphoid	Ptn	Sdc3	1.01012015572437e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+362	Str_Glial	Lymphoid	Ptn	Sdc3	0.000223990059353837	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+363	Str_SmoothMuscle	Lymphoid	Ptn	Sdc3	0.000208899671966207	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+364	Basal	Macrophage	Ptn	Sdc3	0.000369871048968832	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+365	Endothelial	Macrophage	Ptn	Sdc3	0.000447978823027897	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+366	Fibroblast	Macrophage	Ptn	Sdc3	0.000373141955439544	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+367	Monocytes	Macrophage	Ptn	Sdc3	2.88740481522521e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+368	Str_Glial	Macrophage	Ptn	Sdc3	0.000867936153140546	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+369	Str_SmoothMuscle	Macrophage	Ptn	Sdc3	0.00122377803365462	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+370	Basal	Str_Glial	Ptn	Sdc3	0.000217914764642447	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+371	Endothelial	Str_Glial	Ptn	Sdc3	0.000298056734474289	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+372	Fibroblast	Str_Glial	Ptn	Sdc3	0.000171954520023637	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+373	Monocytes	Str_Glial	Ptn	Sdc3	2.90796550566162e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+374	Str_Glial	Str_Glial	Ptn	Sdc3	0.00418065116520293	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+375	Str_SmoothMuscle	Str_Glial	Ptn	Sdc3	0.000835358140261645	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+376	Basal	Str_SmoothMuscle	Ptn	Sdc3	0.000450751755992335	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+377	Endothelial	Str_SmoothMuscle	Ptn	Sdc3	0.0006614318638474	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+378	Fibroblast	Str_SmoothMuscle	Ptn	Sdc3	0.000483554188919442	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+379	Monocytes	Str_SmoothMuscle	Ptn	Sdc3	3.39828161910022e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+380	Str_Glial	Str_SmoothMuscle	Ptn	Sdc3	0.00147335683317849	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+381	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc3	0.00295864718853666	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+382	Basal	Basal	Ptn	Sdc4	0.00361182668858111	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+383	Endothelial	Basal	Ptn	Sdc4	0.00100276481797001	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+384	Fibroblast	Basal	Ptn	Sdc4	0.000403830345943849	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+385	Monocytes	Basal	Ptn	Sdc4	0.000131926359701884	0.02	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+386	Str_Glial	Basal	Ptn	Sdc4	0.00173703129183956	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+387	Str_SmoothMuscle	Basal	Ptn	Sdc4	0.00212487196195652	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+388	Basal	DC	Ptn	Sdc4	7.11377622861582e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+389	Endothelial	DC	Ptn	Sdc4	8.38924496620327e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+390	Fibroblast	DC	Ptn	Sdc4	5.75870300507442e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+391	Str_Glial	DC	Ptn	Sdc4	0.000209537023099734	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+392	Str_SmoothMuscle	DC	Ptn	Sdc4	0.000209063027503692	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+393	Basal	Endothelial	Ptn	Sdc4	0.000153086918870095	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+394	Endothelial	Endothelial	Ptn	Sdc4	0.000413839237979042	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+395	Fibroblast	Endothelial	Ptn	Sdc4	0.000105943549741914	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+396	Str_Glial	Endothelial	Ptn	Sdc4	0.000415430074965239	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+397	Str_SmoothMuscle	Endothelial	Ptn	Sdc4	0.000508852131515393	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+398	Basal	Fibroblast	Ptn	Sdc4	0.000339769849406577	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+399	Endothelial	Fibroblast	Ptn	Sdc4	0.00060182532816257	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+400	Fibroblast	Fibroblast	Ptn	Sdc4	0.000521299694837935	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+401	Str_Glial	Fibroblast	Ptn	Sdc4	0.00130278868593028	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+402	Str_SmoothMuscle	Fibroblast	Ptn	Sdc4	0.00205736369353777	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+403	Basal	Luminal	Ptn	Sdc4	0.0036663664074544	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+404	Endothelial	Luminal	Ptn	Sdc4	0.000981454353939558	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+405	Fibroblast	Luminal	Ptn	Sdc4	0.000360503717761415	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+406	Monocytes	Luminal	Ptn	Sdc4	0.000159659669613569	0.01	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+407	Str_Glial	Luminal	Ptn	Sdc4	0.00183974543019492	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+408	Str_SmoothMuscle	Luminal	Ptn	Sdc4	0.00192804611548914	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+409	Basal	Lymphoid	Ptn	Sdc4	0.000300800903155735	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+410	Endothelial	Lymphoid	Ptn	Sdc4	0.000274780998282288	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+411	Fibroblast	Lymphoid	Ptn	Sdc4	0.000160889068975933	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+412	Str_Glial	Lymphoid	Ptn	Sdc4	0.000649314531692067	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+413	Str_SmoothMuscle	Lymphoid	Ptn	Sdc4	0.000615789872527444	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+414	Basal	Macrophage	Ptn	Sdc4	0.000342459626054125	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+415	Endothelial	Macrophage	Ptn	Sdc4	0.000414704368181894	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+416	Fibroblast	Macrophage	Ptn	Sdc4	0.000345218509303408	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+417	Str_Glial	Macrophage	Ptn	Sdc4	0.000805987349732167	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+418	Str_SmoothMuscle	Macrophage	Ptn	Sdc4	0.00113461922637217	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+419	Basal	Monocytes	Ptn	Sdc4	0.000268067814601476	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+420	Endothelial	Monocytes	Ptn	Sdc4	0.000169161285753041	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+421	Fibroblast	Monocytes	Ptn	Sdc4	7.86482299258315e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+422	Str_Glial	Monocytes	Ptn	Sdc4	0.000502748964669997	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+423	Str_SmoothMuscle	Monocytes	Ptn	Sdc4	0.000340355456751552	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+424	Basal	Str_Glial	Ptn	Sdc4	0.000426800429252587	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+425	Endothelial	Str_Glial	Ptn	Sdc4	0.000585712565736037	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+426	Fibroblast	Str_Glial	Ptn	Sdc4	0.00034175135779175	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+427	Str_Glial	Str_Glial	Ptn	Sdc4	0.00777110850355783	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+428	Str_SmoothMuscle	Str_Glial	Ptn	Sdc4	0.00159637494641349	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+429	Basal	Str_SmoothMuscle	Ptn	Sdc4	0.000479903272080409	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+430	Endothelial	Str_SmoothMuscle	Ptn	Sdc4	0.000704386341817243	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+431	Fibroblast	Str_SmoothMuscle	Ptn	Sdc4	0.000515395687394283	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+432	Str_Glial	Str_SmoothMuscle	Ptn	Sdc4	0.0015623360582339	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+433	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc4	0.00314408317726529	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+434	Basal	Basal	Ptn	Ncl	0.000139369187360198	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+435	Endothelial	Basal	Ptn	Ncl	3.83396206557093e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+436	Fibroblast	Basal	Ptn	Ncl	1.49662995475753e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+437	Monocytes	Basal	Ptn	Ncl	4.87210650872306e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+438	Str_Glial	Basal	Ptn	Ncl	7.74677202915626e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+439	Str_SmoothMuscle	Basal	Ptn	Ncl	8.7753559380189e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+440	Basal	Endothelial	Ptn	Ncl	3.40939122588378e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+441	Endothelial	Endothelial	Ptn	Ncl	9.20754120255919e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+442	Fibroblast	Endothelial	Ptn	Ncl	2.34944804263791e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+443	Monocytes	Endothelial	Ptn	Ncl	2.7144770539022e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+444	Str_Glial	Endothelial	Ptn	Ncl	9.40699881157679e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+445	Str_SmoothMuscle	Endothelial	Ptn	Ncl	0.000114181793030166	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+446	Basal	Luminal	Ptn	Ncl	2.67892699622017e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+447	Endothelial	Luminal	Ptn	Ncl	7.0969358945716e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+448	Fibroblast	Luminal	Ptn	Ncl	2.51621265599444e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+449	Monocytes	Luminal	Ptn	Ncl	1.10992433947911e-06	0.01	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+450	Str_Glial	Luminal	Ptn	Ncl	1.58273455241474e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+451	Str_SmoothMuscle	Luminal	Ptn	Ncl	1.52120525007781e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+452	Basal	Lymphoid	Ptn	Ncl	2.37569087388476e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+453	Endothelial	Lymphoid	Ptn	Ncl	2.16461258075714e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+454	Fibroblast	Lymphoid	Ptn	Ncl	1.25657537098921e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+455	Monocytes	Lymphoid	Ptn	Ncl	2.37710575954182e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+456	Str_Glial	Lymphoid	Ptn	Ncl	5.35318263032859e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+457	Str_SmoothMuscle	Lymphoid	Ptn	Ncl	4.9595457790649e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+458	Basal	Str_SmoothMuscle	Ptn	Ncl	3.50786762629757e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+459	Endothelial	Str_SmoothMuscle	Ptn	Ncl	5.12899279387998e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+460	Fibroblast	Str_SmoothMuscle	Ptn	Ncl	3.70486876556478e-05	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+461	Monocytes	Str_SmoothMuscle	Ptn	Ncl	2.60017923416771e-06	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+462	Str_Glial	Str_SmoothMuscle	Ptn	Ncl	0.00012166412587214	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+463	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Ncl	0.00023658979740848	0	PTN_NCL	Ptn  - Ncl	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+464	Basal	Basal	Hgf	Met	0.00108767704084949	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+465	Fibroblast	Basal	Hgf	Met	0.00111253639816244	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+466	Luminal	Basal	Hgf	Met	0.000949494049377687	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+467	Str_SmoothMuscle	Basal	Hgf	Met	0.000324213091574529	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+468	Fibroblast	Endothelial	Hgf	Met	0.000760014003529405	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+469	Basal	Luminal	Hgf	Met	0.00116569719866885	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+470	Fibroblast	Luminal	Hgf	Met	0.00103434051869538	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+471	Luminal	Luminal	Hgf	Met	0.001189730958047	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+472	Str_SmoothMuscle	Luminal	Hgf	Met	0.000312687065052314	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121
+473	Fibroblast	Monocytes	Hgf	Met	0.000105178456875314	0	HGF_MET	Hgf  - Met	HGF	Secreted Signaling	PMID: 28475121

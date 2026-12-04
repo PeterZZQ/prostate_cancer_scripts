@@ -1,0 +1,58 @@
+source	target	ligand	receptor	prob	pval	interaction_name	interaction_name_2	pathway_name	annotation	evidence
+1	Lymphoid	Lymphoid	Ccl5	Ackr1	0.000187207806760664	0	CCL5_ACKR1	Ccl5  - Ackr1	CCL	Secreted Signaling	PMID: 26740381
+2	Monocytes	Monocytes	Cxcl1	Ackr1	0.000808573666317245	0	CXCL1_ACKR1	Cxcl1  - Ackr1	CXCL	Secreted Signaling	KEGG: mmu04060
+3	Monocytes	Fibroblast	Il4	Il4ra	5.86224656064819e-06	0	IL4_IL4R	Il4  - Il4r	IL4	Secreted Signaling	KEGG: mmu04060
+4	Monocytes	Macrophage	Il4	Il4ra	8.54101243615816e-07	0	IL4_IL4R	Il4  - Il4r	IL4	Secreted Signaling	KEGG: mmu04060
+5	Lymphoid	Luminal	Spp1	Cd44	2.89042760032127e-06	0	SPP1_CD44	Spp1  - Cd44	SPP1	Secreted Signaling	PMID: 21907263
+6	Endothelial	Basal	Ptn	Sdc1	0.000158618341951468	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+7	Str_SmoothMuscle	Basal	Ptn	Sdc1	0.000500526555091956	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+8	Endothelial	Endothelial	Ptn	Sdc1	2.78281346123613e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+9	Str_SmoothMuscle	Endothelial	Ptn	Sdc1	1.63338251293817e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+10	Endothelial	Fibroblast	Ptn	Sdc1	3.08081297122368e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+11	Str_SmoothMuscle	Fibroblast	Ptn	Sdc1	0.000182851026068364	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+12	Endothelial	Luminal	Ptn	Sdc1	7.58060625378293e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+13	Str_SmoothMuscle	Luminal	Ptn	Sdc1	0.000260342720924316	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+14	Endothelial	Lymphoid	Ptn	Sdc1	2.56232652188174e-06	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+15	Str_SmoothMuscle	Lymphoid	Ptn	Sdc1	6.53626301259254e-06	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+16	Endothelial	Macrophage	Ptn	Sdc1	9.77458204201568e-06	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+17	Str_SmoothMuscle	Macrophage	Ptn	Sdc1	4.28946567413969e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+18	Endothelial	Monocytes	Ptn	Sdc1	1.04351829497841e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+19	Str_SmoothMuscle	Monocytes	Ptn	Sdc1	3.18710545603188e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+20	Endothelial	Str_Glial	Ptn	Sdc1	5.1480401484996e-06	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+21	Str_SmoothMuscle	Str_Glial	Ptn	Sdc1	2.01154808106498e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+22	Endothelial	Str_SmoothMuscle	Ptn	Sdc1	3.94759356064796e-05	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+23	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc1	0.000328945545665814	0	PTN_SDC1	Ptn  - Sdc1	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+24	Endothelial	Basal	Ptn	Sdc3	6.28192690595329e-06	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+25	Str_SmoothMuscle	Basal	Ptn	Sdc3	2.02603063038958e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+26	Endothelial	DC	Ptn	Sdc3	1.31626321861937e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+27	Str_SmoothMuscle	DC	Ptn	Sdc3	3.65218778325569e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+28	Endothelial	Endothelial	Ptn	Sdc3	8.82473046772348e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+29	Str_SmoothMuscle	Endothelial	Ptn	Sdc3	5.17172432969922e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+30	Endothelial	Fibroblast	Ptn	Sdc3	1.40513003033192e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+31	Str_SmoothMuscle	Fibroblast	Ptn	Sdc3	8.35382891451644e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+32	Endothelial	Lymphoid	Ptn	Sdc3	8.81008823678304e-06	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+33	Str_SmoothMuscle	Lymphoid	Ptn	Sdc3	2.24310696235949e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+34	Endothelial	Macrophage	Ptn	Sdc3	2.34635534271196e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+35	Str_SmoothMuscle	Macrophage	Ptn	Sdc3	0.000102820562236085	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+36	Endothelial	Str_Glial	Ptn	Sdc3	1.47528120637235e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+37	Str_SmoothMuscle	Str_Glial	Ptn	Sdc3	5.7565494405763e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+38	Endothelial	Str_SmoothMuscle	Ptn	Sdc3	4.69577463252182e-05	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+39	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc3	0.000391008880431456	0	PTN_SDC3	Ptn  - Sdc3	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+40	Endothelial	Basal	Ptn	Sdc4	8.48551793151736e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+41	Str_SmoothMuscle	Basal	Ptn	Sdc4	0.0002705928325629	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+42	Endothelial	DC	Ptn	Sdc4	3.38662838791606e-06	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+43	Str_SmoothMuscle	DC	Ptn	Sdc4	9.41419288710762e-06	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+44	Endothelial	Fibroblast	Ptn	Sdc4	1.76174933273226e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+45	Str_SmoothMuscle	Fibroblast	Ptn	Sdc4	0.00010470230069815	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+46	Endothelial	Luminal	Ptn	Sdc4	0.000146581405065312	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+47	Str_SmoothMuscle	Luminal	Ptn	Sdc4	0.00049847435273663	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+48	Endothelial	Lymphoid	Ptn	Sdc4	1.82046080489789e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+49	Str_SmoothMuscle	Lymphoid	Ptn	Sdc4	4.6218196798454e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+50	Endothelial	Macrophage	Ptn	Sdc4	2.12661029377085e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+51	Str_SmoothMuscle	Macrophage	Ptn	Sdc4	9.32123330441412e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+52	Endothelial	Monocytes	Ptn	Sdc4	9.36826143589891e-06	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+53	Str_SmoothMuscle	Monocytes	Ptn	Sdc4	2.86344480047212e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+54	Endothelial	Str_Glial	Ptn	Sdc4	3.83416380882274e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+55	Str_SmoothMuscle	Str_Glial	Ptn	Sdc4	0.000149102673996968	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+56	Endothelial	Str_SmoothMuscle	Ptn	Sdc4	2.98217340177022e-05	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911
+57	Str_SmoothMuscle	Str_SmoothMuscle	Ptn	Sdc4	0.000248729704877241	0	PTN_SDC4	Ptn  - Sdc4	PTN	Secreted Signaling	PMID: 28356350; PMID: 25620911

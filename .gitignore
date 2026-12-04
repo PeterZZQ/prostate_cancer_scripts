@@ -1,0 +1,7 @@
+**/_*
+# large AnnData outputs
+results_scrnaseq/annot_immune_subtype/*.h5ad
+results_merfish/**/*.h5ad
+results_merfish/**/scanvi_lymph/model.pt
+results_merfish/**/scanvi_macro/model.pt
+.DS_Store

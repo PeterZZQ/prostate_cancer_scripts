@@ -1,0 +1,2 @@
+ID	Description	setSize	enrichmentScore	NES	pvalue	p.adjust	qvalue	rank	leading_edge	core_enrichment
+HALLMARK_GLYCOLYSIS	HALLMARK_GLYCOLYSIS	HALLMARK_GLYCOLYSIS	130	0.642682689176195	1.77507094581138	0.000354729839863702	0.0177364919931851	0.016429592583161	590	tags=15%, list=6%, signal=14%	Vegfa/Cd44/Sox9/Dcn/Chpf2/Gys1/Cldn3/B3gnt3/Isg20/Galk2/Gmppa/Paxip1/Polr3k/Hk2/Tpst1/Sdc3/Ak3/Pmm2/Mxi1

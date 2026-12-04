@@ -21,20 +21,10 @@ import utils
 # Load data
 #
 # --------------------------------------------------------
-# old merfish dataset
-# base_path = "../dataset/data_merfish/"
-# dataset_name = "region_0/" # PP15
-# dataset_name = "region_1/" # PPC15
-
-# merfish0617
-# base_path = "../dataset/merfish0617/"
+# merfish0617 (dataset used in the manuscript), run once per region
+base_path = "../dataset/merfish0617/"
 # dataset_name = "region_0/" # PPC15
-# dataset_name = "region_1/" # PP15
-
-# merfish0626
-base_path = "../dataset/merfish0626/"
-# dataset_name = "region_0/" # PPC19
-dataset_name = "region_1/" # PP19
+dataset_name = "region_1/" # PP15
 
 cell_by_gene = pd.read_csv(base_path + dataset_name + "cell_by_gene.csv", index_col=0)
 meta_cell = pd.read_csv(base_path + dataset_name + "cell_metadata.csv", index_col=0)
@@ -54,9 +44,6 @@ adata = AnnData(X = cell_by_gene, obs = meta_cell, var = meta_gene)
 adata.obsm["spatial"] = adata.obs[["center_x", "center_y"]].values
 adata.obs.drop(columns=["center_x", "center_y"], inplace=True)
 
-# # NOTE: only for pp in 0626
-# selected_cells = np.array([str(x) for x in pd.read_csv("../dataset/merfish0626/selected_cellid.csv", header = None).values.squeeze()], dtype = object)
-# adata = adata[selected_cells,:]
 adata.write_h5ad(base_path + dataset_name + "adata.h5ad")
 
 # In[]
@@ -107,14 +94,9 @@ sc.pl.umap(adata)
 # Load Proseg data
 #
 # --------------------------------------------------------
-merfish = "merfish0626"
-if merfish == "merfish1":
-    base_path = "../dataset/data_merfish/"
-elif merfish == "merfish0617":
-    base_path = "../dataset/merfish0617/"
-elif merfish == "merfish0626":
-    base_path = "../dataset/merfish0626/"
+base_path = "../dataset/merfish0617/"
 
+# region0: PPC15, region1: PP15, run once per region
 block = "region1"
 if block == "region0":
     dataset_name = "region_0/proseg_results/"
@@ -134,7 +116,7 @@ meta_gene = meta_gene.loc[keep_genes]
 meta_gene['expression'] = cell_by_gene.sum(axis=0)
 vizgen_genes = meta_gene.index.tolist()
 
-# rename the cell barcode to make it unique
+# rename the cell barcode to make it unique, need to update
 cell_by_gene.index = ["cell" + str(x) + "-" + block + "-merfish1" for x in cell_by_gene.index.values]
 meta_cell.index = [x for x in cell_by_gene.index.values]
 # create anndata
@@ -160,12 +142,7 @@ sc.pp.calculate_qc_metrics(adata, percent_top = None, log1p=False, inplace = Tru
 sc.pl.scatter(adata, x="total_counts", y="n_genes_by_counts")
 sc.pl.scatter(adata, basis = "spatial", color = "total_counts")
 sc.pl.scatter(adata, basis = "spatial", color = "n_genes_by_counts")
-# filter cells according to qc, mainly luminal
-# merfish1 region 0
-# adata = adata[adata.obs["n_genes_by_counts"] < 90, :]
-# merfish1 region 1
-# adata = adata[adata.obs["n_genes_by_counts"] < 80, :]
-# merfish0617, merfish0626 region 0, 1
+# filter cells according to qc: keep cells with 10-140 expressed genes
 adata = adata[adata.obs["n_genes_by_counts"] < 140, :]
 
 
@@ -184,18 +161,5 @@ fig = plt.figure(figsize = (10, 7))
 ax = fig.add_subplot()
 sc.pl.umap(adata, color = "n_genes_by_counts", ax = ax)
 fig.savefig(base_path + dataset_name + "umap_orig.png", dpi = 150, bbox_inches = "tight")
-
-
-# In[]
-assert merfish == "merfish0626"
-assert block == "region1"
-adata = sc.read_h5ad(base_path + dataset_name + "adata_qc.h5ad")
-sc.pp.neighbors(adata, n_neighbors = 30, use_rep = "X_spatial")
-sc.tl.leiden(adata, resolution = 0.01)
-fig = utils.plot_embeds(embed = adata.obsm["X_spatial"], annos = adata.obs[["leiden"]], markerscale = 5)
-# remove clusters 9, 3, 1
-adata_sub = adata[~adata.obs["leiden"].isin(["9", "3", "1", "12"])]
-adata_sub.write_h5ad(base_path + dataset_name + "adata_qc_f.h5ad")
-
 
 # %%

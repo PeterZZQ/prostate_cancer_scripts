@@ -26,19 +26,18 @@ datadir_m1477_ppc = cellranger_dir + "M1477-XPPC/"
 # 1. Processing raw data and generate raw anndata file
 #
 # ------------------------------------------------------------------------------------------
-if False:
-    # already saved
-    for data_dir in [datadir_m1417_pp12, datadir_m1416_pp18, datadir_m1436_ppc12, datadir_m1437_ppc18, datadir_m1476_pp, datadir_m1477_ppc]:
-        barcodes = pd.read_csv(data_dir + "filtered_feature_bc_matrix/barcodes.tsv", header = None, sep = "\t").values.squeeze()
-        features = pd.read_csv(data_dir + "filtered_feature_bc_matrix/features.tsv", header = None, sep = "\t")
-        matrix = mmread(data_dir + "filtered_feature_bc_matrix/matrix.mtx")
+# # already saved
+# for data_dir in [datadir_m1417_pp12, datadir_m1416_pp18, datadir_m1436_ppc12, datadir_m1437_ppc18, datadir_m1476_pp, datadir_m1477_ppc]:
+#     barcodes = pd.read_csv(data_dir + "filtered_feature_bc_matrix/barcodes.tsv", header = None, sep = "\t").values.squeeze()
+#     features = pd.read_csv(data_dir + "filtered_feature_bc_matrix/features.tsv", header = None, sep = "\t")
+#     matrix = mmread(data_dir + "filtered_feature_bc_matrix/matrix.mtx")
 
-        adata = AnnData(X = csr_matrix(matrix.T))
-        adata.obs.index = barcodes
-        adata.var.index = features[1].values.squeeze()
-        adata.var["gene_ids"] = features[0].values.squeeze()
-        adata.var_names_make_unique()
-        adata.write_h5ad(data_dir + "adata_raw.h5ad")
+#     adata = AnnData(X = csr_matrix(matrix.T))
+#     adata.obs.index = barcodes
+#     adata.var.index = features[1].values.squeeze()
+#     adata.var["gene_ids"] = features[0].values.squeeze()
+#     adata.var_names_make_unique()
+#     adata.write_h5ad(data_dir + "adata_raw.h5ad")
 
 # In[]
 # ------------------------------------------------------------------------------------------
@@ -146,73 +145,73 @@ adata_intact.obs.to_csv(raw_dir + "qc_data/meta_intact.csv")
 adata_intact.var.to_csv(raw_dir + "qc_data/gene_intact.csv")
 
 # In[]
-# ------------------------------------------------------------------------------------------
-#
-# 4. Quality Control, Intact and Castrated samples are preprocessed separately. Castrated:
-#
-# ------------------------------------------------------------------------------------------
-
-print(adata_castrated)
-adata_castrated.var_names_make_unique() # gene_ids are still unique
-# # check the top expressed genes
-# sc.pl.highest_expr_genes(adata_castrated, n_top=20)
-
-# basic filtering, remove genes and cells with low quality
-sc.pp.filter_cells(adata_castrated, min_genes=200)
-sc.pp.filter_genes(adata_castrated, min_cells=3)
-print(adata_castrated)
-
-# check the mitochondrial genes
-adata_castrated.var['mt'] = adata_castrated.var_names.str.startswith('mt-')
-sc.pp.calculate_qc_metrics(adata_castrated, qc_vars=['mt'], percent_top=None, log1p=False, inplace=True)
-sc.pl.scatter(adata_castrated, x='total_counts', y='pct_counts_mt')
-# n_genes_by_counts: the number of genes expressed in the count matrix
-sc.pl.scatter(adata_castrated, x='total_counts', y='n_genes_by_counts')
-sc.pl.violin(adata_castrated, ['n_genes_by_counts', 'total_counts', 'pct_counts_mt'], jitter=0.4, multi_panel=True)
-
-# In[]
-# remove cells with too many mitochondrial genes or too many total counts
-adata_castrated = adata_castrated[adata_castrated.obs.n_genes_by_counts < 10000, :]
-adata_castrated = adata_castrated[adata_castrated.obs.pct_counts_mt < 20, :]
-adata_castrated.write_h5ad(raw_dir + "qc_data/adata_qc_castrated.h5ad")
-
-mmwrite(raw_dir + "qc_data/X_castrated.mtx", adata_castrated.X)
-adata_castrated.obs.to_csv(raw_dir + "qc_data/meta_castrated.csv")
-adata_castrated.var.to_csv(raw_dir + "qc_data/gene_castrated.csv")
-
-# # In[]
-# # ---------------------------------------------------------------
+# # ------------------------------------------------------------------------------------------
 # #
-# # Sanity check
+# # 4. Quality Control, Intact and Castrated samples are preprocessed separately. Castrated:
 # #
-# # ---------------------------------------------------------------
-# adata_merge = AnnData.concatenate(adata_intact, adata_castrated, join = "inner")
+# # ------------------------------------------------------------------------------------------
 
-# # log-normalize the gene expression data
-# sc.pp.normalize_total(adata_merge, target_sum=1e4)
-# sc.pp.log1p(adata_merge)
+# print(adata_castrated)
+# adata_castrated.var_names_make_unique() # gene_ids are still unique
+# # # check the top expressed genes
+# # sc.pl.highest_expr_genes(adata_castrated, n_top=20)
 
-# # keep only highly variable genes
-# sc.pp.highly_variable_genes(adata_merge, n_top_genes = 2000)
-# adata_merge.raw = adata_merge
-# adata_merge = adata_merge[:, adata_merge.var.highly_variable]
+# # basic filtering, remove genes and cells with low quality
+# sc.pp.filter_cells(adata_castrated, min_genes=200)
+# sc.pp.filter_genes(adata_castrated, min_cells=3)
+# print(adata_castrated)
+
+# # check the mitochondrial genes
+# adata_castrated.var['mt'] = adata_castrated.var_names.str.startswith('mt-')
+# sc.pp.calculate_qc_metrics(adata_castrated, qc_vars=['mt'], percent_top=None, log1p=False, inplace=True)
+# sc.pl.scatter(adata_castrated, x='total_counts', y='pct_counts_mt')
+# # n_genes_by_counts: the number of genes expressed in the count matrix
+# sc.pl.scatter(adata_castrated, x='total_counts', y='n_genes_by_counts')
+# sc.pl.violin(adata_castrated, ['n_genes_by_counts', 'total_counts', 'pct_counts_mt'], jitter=0.4, multi_panel=True)
 
 # # In[]
-# sc.pp.neighbors(adata_merge, n_neighbors=30, n_pcs=100)
-# sc.tl.umap(adata_merge)
-# sc.pl.umap(adata_merge, color = ["sample"])
+# # remove cells with too many mitochondrial genes or too many total counts
+# adata_castrated = adata_castrated[adata_castrated.obs.n_genes_by_counts < 10000, :]
+# adata_castrated = adata_castrated[adata_castrated.obs.pct_counts_mt < 20, :]
+# adata_castrated.write_h5ad(raw_dir + "qc_data/adata_qc_castrated.h5ad")
 
-# # In[]
-# # load cell type annotations
-# adata_intact_seurat = sc.read_h5ad(raw_dir + "adata_seurat.h5ad")
-# annot_intact = adata_intact_seurat.obs[["annot"]]
-# adata_intact.obs["annot"] = annot_intact.loc[adata_intact.obs.index,"annot"]
+# mmwrite(raw_dir + "qc_data/X_castrated.mtx", adata_castrated.X)
+# adata_castrated.obs.to_csv(raw_dir + "qc_data/meta_castrated.csv")
+# adata_castrated.var.to_csv(raw_dir + "qc_data/gene_castrated.csv")
 
-# sc.pl.umap(adata_intact, color = ["sample", "annot"])
+# # # In[]
+# # # ---------------------------------------------------------------
+# # #
+# # # Sanity check
+# # #
+# # # ---------------------------------------------------------------
+# # adata_merge = AnnData.concatenate(adata_intact, adata_castrated, join = "inner")
 
-# adata_castrated_seurat = sc.read_h5ad(raw_dir + "adata_castrated_seurat.h5ad")
-# annot_merge = np.concatenate([adata_intact_seurat.obs["annot"].values, adata_castrated_seurat.obs["annot_transfer"].values], axis = 0)
-# annot_merge = pd.DataFrame(index = np.concatenate([adata_intact_seurat.obs.index.values, adata_castrated_seurat.obs.index.values], axis = 0), data = annot_merge, columns = ["annot"])
+# # # log-normalize the gene expression data
+# # sc.pp.normalize_total(adata_merge, target_sum=1e4)
+# # sc.pp.log1p(adata_merge)
+
+# # # keep only highly variable genes
+# # sc.pp.highly_variable_genes(adata_merge, n_top_genes = 2000)
+# # adata_merge.raw = adata_merge
+# # adata_merge = adata_merge[:, adata_merge.var.highly_variable]
+
+# # # In[]
+# # sc.pp.neighbors(adata_merge, n_neighbors=30, n_pcs=100)
+# # sc.tl.umap(adata_merge)
+# # sc.pl.umap(adata_merge, color = ["sample"])
+
+# # # In[]
+# # # load cell type annotations
+# # adata_intact_seurat = sc.read_h5ad(raw_dir + "adata_seurat.h5ad")
+# # annot_intact = adata_intact_seurat.obs[["annot"]]
+# # adata_intact.obs["annot"] = annot_intact.loc[adata_intact.obs.index,"annot"]
+
+# # sc.pl.umap(adata_intact, color = ["sample", "annot"])
+
+# # adata_castrated_seurat = sc.read_h5ad(raw_dir + "adata_castrated_seurat.h5ad")
+# # annot_merge = np.concatenate([adata_intact_seurat.obs["annot"].values, adata_castrated_seurat.obs["annot_transfer"].values], axis = 0)
+# # annot_merge = pd.DataFrame(index = np.concatenate([adata_intact_seurat.obs.index.values, adata_castrated_seurat.obs.index.values], axis = 0), data = annot_merge, columns = ["annot"])
 
 
 # %%
